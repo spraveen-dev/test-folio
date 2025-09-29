@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Prakash Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particles Background -->
+    <div class="particles"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-code"></i>
+                Prakash
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="contact.html" class="active"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="documents.html"><i class="fas fa-file-alt"></i> Documents</a></li>
+                <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+            </ul>
+            
+            <button class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <button class="mobile-menu-close">
+            <i class="fas fa-times"></i>
+        </button>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+            <li><a href="contact.html" class="active"><i class="fas fa-envelope"></i> Contact</a></li>
+            <li><a href="documents.html"><i class="fas fa-file-alt"></i> Documents</a></li>
+            <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+        </ul>
+    </div>
+    
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Contact Hero -->
+        <section class="contact-hero section">
+            <div class="container text-center">
+                <div class="contact-hero-content fade-in" data-animation="fade-in">
+                    <h1>Get In Touch</h1>
+                    <p>Let's discuss your project and bring your ideas to life</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Content -->
+        <section class="section">
+            <div class="container">
+                <div class="contact-grid grid-2">
+                    <!-- Contact Form -->
+                    <div class="contact-form-section fade-in" data-animation="slide-left">
+                        <div class="contact-form-card glass-card">
+                            <h2>
+                                <i class="fas fa-envelope"></i>
+                                Send a Message
+                            </h2>
+                            
+                            <form id="contactForm" class="contact-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <input type="text" id="firstName" class="form-control" placeholder=" " required>
+                                        <label for="firstName" class="floating-label">First Name</label>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <input type="text" id="lastName" class="form-control" placeholder=" " required>
+                                        <label for="lastName" class="floating-label">Last Name</label>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <input type="email" id="email" class="form-control" placeholder=" " required>
+                                    <label for="email" class="floating-label">Email Address</label>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <input type="tel" id="phone" class="form-control" placeholder=" ">
+                                    <label for="phone" class="floating-label">Phone Number (Optional)</label>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <select id="subject" class="form-control" required>
+                                        <option value="">Select a subject</option>
+                                        <option value="web-development">Web Development</option>
+                                        <option value="mobile-development">Mobile Development</option>
+                                        <option value="ui-ux-design">UI/UX Design</option>
+                                        <option value="consultation">Consultation</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                    <label for="subject" class="floating-label">Subject</label>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <textarea id="message" class="form-control" rows="5" placeholder=" " required></textarea>
+                                    <label for="message" class="floating-label">Your Message</label>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary btn-full">
+                                    <i class="fas fa-paper-plane"></i>
+                                    Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Information -->
+                    <div class="contact-info-section fade-in" data-animation="slide-right">
+                        <div class="contact-info-card glass-card">
+                            <h2>
+                                <i class="fas fa-address-card"></i>
+                                Contact Information
+                            </h2>
+                            
+                            <div class="contact-info-items">
+                                <div class="contact-info-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h3>Email</h3>
+                                        <p>prakash@portfolio.com</p>
+                                        <small>I'll respond within 24 hours</small>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-info-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h3>Phone</h3>
+                                        <p>+91 98765 43210</p>
+                                        <small>Available Mon-Fri, 9AM-6PM IST</small>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-info-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h3>Location</h3>
+                                        <p>Mumbai, Maharashtra</p>
+                                        <small>India</small>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-info-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h3>Response Time</h3>
+                                        <p>Within 24 Hours</p>
+                                        <small>Usually much faster!</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Social Media Card -->
+                        <div class="social-media-card glass-card mt-3">
+                            <h3>
+                                <i class="fas fa-share-alt"></i>
+                                Follow Me
+                            </h3>
+                            <p>Stay connected on social media</p>
+                            
+                            <div class="social-media-links">
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-github"></i>
+                                    <span>GitHub</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-linkedin"></i>
+                                    <span>LinkedIn</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-twitter"></i>
+                                    <span>Twitter</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-instagram"></i>
+                                    <span>Instagram</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- FAQ Section -->
+        <section class="section">
+            <div class="container">
+                <div class="faq-header text-center mb-4 fade-in" data-animation="fade-in">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Quick answers to common questions</p>
+                </div>
+                
+                <div class="faq-grid grid-2">
+                    <div class="faq-item glass-card fade-in" data-animation="slide-left">
+                        <h3>
+                            <i class="fas fa-question-circle"></i>
+                            What services do you offer?
+                        </h3>
+                        <p>I specialize in full-stack web development, mobile app development, and UI/UX design. This includes custom websites, web applications, mobile apps for iOS and Android, and complete design solutions.</p>
+                    </div>
+                    
+                    <div class="faq-item glass-card fade-in" data-animation="slide-right">
+                        <h3>
+                            <i class="fas fa-clock"></i>
+                            What's your typical project timeline?
+                        </h3>
+                        <p>Project timelines vary based on complexity. Simple websites take 1-2 weeks, while complex web applications can take 6-12 weeks. I'll provide a detailed timeline during our initial consultation.</p>
+                    </div>
+                    
+                    <div class="faq-item glass-card fade-in" data-animation="slide-left">
+                        <h3>
+                            <i class="fas fa-dollar-sign"></i>
+                            How do you handle pricing?
+                        </h3>
+                        <p>I offer competitive rates based on project scope and requirements. I provide detailed quotes after understanding your needs. Payment is typically structured in milestones for larger projects.</p>
+                    </div>
+                    
+                    <div class="faq-item glass-card fade-in" data-animation="slide-right">
+                        <h3>
+                            <i class="fas fa-support"></i>
+                            Do you provide ongoing support?
+                        </h3>
+                        <p>Yes! I offer maintenance and support packages for all projects. This includes bug fixes, security updates, feature enhancements, and technical support as needed.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer glass">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>
+                        <i class="fas fa-code"></i>
+                        Prakash
+                    </h3>
+                    <p>Professional developer and creative designer dedicated to creating exceptional digital experiences.</p>
+                    
+                    <div class="footer-social">
+                        <a href="#" title="GitHub" class="social-icon github">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" title="LinkedIn" class="social-icon linkedin">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" title="Twitter" class="social-icon twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" title="Instagram" class="social-icon instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="documents.html">Documents</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Prakash Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    
+    <style>
+        /* Contact page specific styles */
+        .contact-hero {
+            padding-top: 2rem;
+        }
+        
+        .contact-hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #ffffff, #e0e0e0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .contact-hero-content p {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+        }
+        
+        .contact-grid {
+            align-items: flex-start;
+        }
+        
+        .contact-form-card h2,
+        .contact-info-card h2 {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            font-size: 1.5rem;
+        }
+        
+        .contact-form-card h2 i,
+        .contact-info-card h2 i {
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        
+        .btn-full {
+            width: 100%;
+            margin-top: 1rem;
+        }
+        
+        .contact-info-items {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        
+        .contact-info-item {
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+        }
+        
+        .contact-icon {
+            background: var(--primary-gradient);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        
+        .contact-details h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+            color: var(--text-primary);
+        }
+        
+        .contact-details p {
+            margin-bottom: 0.25rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+        
+        .contact-details small {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.85rem;
+        }
+        
+        .social-media-card {
+            text-align: center;
+        }
+        
+        .social-media-card h3 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+        
+        .social-media-card h3 i {
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .social-media-card p {
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+        
+        .social-media-links {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        
+        .social-link {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.2);
+            color: var(--text-primary);
+            transform: translateY(-2px);
+        }
+        
+        .social-link i {
+            font-size: 1.1rem;
+        }
+        
+        .social-link span {
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .faq-item {
+            padding: 2rem;
+        }
+        
+        .faq-item h3 {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            color: var(--text-primary);
+        }
+        
+        .faq-item h3 i {
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .faq-item p {
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        
+        /* Form enhancements */
+        select.form-control {
+            cursor: pointer;
+        }
+        
+        select.form-control option {
+            background: #2d1b69;
+            color: white;
+        }
+        
+        .form-control:focus + .floating-label,
+        .form-control:not(:placeholder-shown) + .floating-label,
+        .form-control:valid + .floating-label {
+            top: -0.5rem;
+            left: 1rem;
+            font-size: 0.8rem;
+            color: var(--text-primary);
+            background: rgba(139, 92, 246, 0.8);
+            border-radius: 5px;
+        }
+        
+        /* Mobile responsive */
+        @media (max-width: 768px) {
+            .contact-hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .social-media-links {
+                grid-template-columns: 1fr;
+            }
+            
+            .faq-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .contact-hero-content h1 {
+                font-size: 2rem;
+            }
+            
+            .contact-info-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-icon {
+                align-self: center;
+            }
+        }
+    </style>
+</body>
+</html>
